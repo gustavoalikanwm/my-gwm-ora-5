@@ -1,13 +1,5 @@
 [
   {
-    "id": "26/2825",
-    "navio": "BRASILIA HIGHWAY",
-    "armador": "K LINE RORO & BU",
-    "eta_utc": "2026-12-05T04:00:00+00:00",
-    "tipo_operacao": "Embarque/ Descarga",
-    "servico": "CAR      Car Carrier - TEV"
-  },
-  {
     "id": "26/2996",
     "navio": "CLOVER ACE",
     "armador": "MOL",
@@ -21,6 +13,14 @@
     "armador": "NYK LINE",
     "eta_utc": "2026-12-07T14:00:00+00:00",
     "tipo_operacao": "Embarque",
+    "servico": "CAR      Car Carrier - TEV"
+  },
+  {
+    "id": "26/2825",
+    "navio": "BRASILIA HIGHWAY",
+    "armador": "K LINE RORO & BU",
+    "eta_utc": "2026-12-09T07:00:00+00:00",
+    "tipo_operacao": "Embarque/ Descarga",
     "servico": "CAR      Car Carrier - TEV"
   },
   {
@@ -60,7 +60,7 @@
     "navio": "BRASILIA HIGHWAY",
     "armador": "K LINE RORO & BU",
     "eta_utc": "2026-12-20T22:00:00+00:00",
-    "tipo_operacao": "--",
+    "tipo_operacao": "Embarque",
     "servico": "CAR      Car Carrier - TEV"
   },
   {
