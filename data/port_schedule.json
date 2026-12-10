@@ -1,13 +1,5 @@
 [
   {
-    "id": "26/2825",
-    "navio": "BRASILIA HIGHWAY",
-    "armador": "K LINE RORO & BU",
-    "eta_utc": "2026-12-09T08:00:00+00:00",
-    "tipo_operacao": "Embarque/ Descarga",
-    "servico": "CAR      Car Carrier - TEV"
-  },
-  {
     "id": "26/2976",
     "navio": "GRANDE LAGOS",
     "armador": "GCN",
@@ -53,14 +45,6 @@
     "armador": "K LINE RORO & BU",
     "eta_utc": "2026-12-24T16:00:00+00:00",
     "tipo_operacao": "Embarque",
-    "servico": "CAR      Car Carrier - TEV"
-  },
-  {
-    "id": "27/0030",
-    "navio": "GRAND VEGA",
-    "armador": "K LINE RORO & BU",
-    "eta_utc": "2026-12-25T11:00:00+00:00",
-    "tipo_operacao": "--",
     "servico": "CAR      Car Carrier - TEV"
   },
   {
