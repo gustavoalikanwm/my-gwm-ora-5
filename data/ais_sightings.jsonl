@@ -9,3 +9,4 @@
 {"kind": "position", "mmsi": 538012091, "ship_name": "VIKING CARINA", "latitude": -27.107833333333335, "longitude": 153.7199, "sog_knots": 3.2, "cog_degrees": 159, "timestamp_utc": "2026-11-14 12:36:10.613027879 +0000 UTC"}
 {"kind": "static", "mmsi": 538012091, "ship_name": "VIKING CARINA", "destination": "CNSGH", "eta_month": 11, "eta_day": 26, "timestamp_utc": "2026-11-15 22:10:28.618769271 +0000 UTC"}
 {"kind": "position", "mmsi": 538012091, "ship_name": "VIKING CARINA", "latitude": -27.37496666666667, "longitude": 153.16591666666667, "sog_knots": 5.2, "cog_degrees": 26, "timestamp_utc": "2026-11-15 22:10:35.200829785 +0000 UTC"}
+{"kind": "position", "mmsi": 538012091, "ship_name": "VIKING CARINA", "latitude": -38.6599, "longitude": 144.73765, "sog_knots": 9.5, "cog_degrees": 305, "timestamp_utc": "2026-12-16 20:29:46.271817843 +0000 UTC"}
